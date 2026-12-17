@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>第一阶段 · 从选课读懂表关系</title>
+<style>body{font:16px/1.8 "Microsoft Yahei",sans-serif;color:#193650;background:#eff4f8;margin:4% auto;max-width:980px;padding:0 18px}section{background:white;border-radius:16px;padding:22px;margin:18px 0}h2,h1{line-height:1.4;margin:8px 0}b,small{color:#087768}button,select{font:inherit;border-radius:8px;border:1px solid #bad1db;padding:6px 13px;margin:4px;background:white;color:inherit}button{background:#096b63;color:white;cursor:pointer}table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:8px;border-bottom:1px solid #dae6ed}#msg{background:#fff4d7;padding:9px}summary{cursor:pointer;font-weight:bold}section{overflow:auto}</style>
+<b>数据库原理　/　01　教务局部模型</b><h1>两名学生抢最后一个名额</h1>
+同一门《数据库原理》（DB01，3 学分）本学期开了两个班。学生选的是具体班次。下面只模拟规则，没有连接数据库，刷新会重置。
+<section><h2>先试一次</h2>张三选 101 班 → 李四也选 101 班 → 张三退课 → 李四重试。留意选课记录和剩余名额。<p>
+<select id="who"><option>张三</option><option>李四</option></select><select id="which"><option>101</option><option>102</option></select>
+<button onclick="act(1)">选课</button><button onclick="act(0)">退课</button><button onclick="location.reload()">重置</button></p>
+<div id="msg" role="status">两个班各有一个名额。先点击选课。</div>
+<h3>开课班次　<small>剩余名额由有效选课数算出</small></h3><table><thead><tr><th>课程号</th><th>班次号</th><th>容量</th><th>剩余名额</th></tr></thead><tbody id="seats"></tbody></table>
+<h3>选课记录　<small>学号与班次号一起标识一行</small></h3><table><thead><tr><th>学号</th><th>姓名（关联显示）</th><th>班次号</th><th>状态</th></tr></thead><tbody id="records"></tbody></table></section>
+<section><h2>为什么需要五张表？</h2>
+<p><b>学生 → 选课 ← 开课班次 ← 课程</b>　每次选课都能查到谁选了哪个班，再从班次查到课程。<b>选课 → 成绩</b>　刚选上课时还没有成绩，考了零分则有一条分数为 0 的记录。</p>
+<details open><summary>为什么选课表不直接保存姓名？</summary>学号决定姓名。若把姓名放在选课表，每选一次课就要重复存一次。选课表的联合主键是（学号，班次号），姓名只依赖其中的学号，这叫部分依赖，会违反第二范式。上表显示姓名时从学生表查出即可。</details>
+<details><summary>第三范式怎么分析？</summary>示例仅考虑当前状态。设（学号，班次号）为唯一候选键，它决定选课时间、选课状态和退课时间。单独知道学号或班次号都不能确定这些值。假定没有其他非平凡函数依赖，则每个非平凡函数依赖的决定因素都是超键，满足第三范式。若要保留每次退选历史，同一对编号会出现多次，需要重新设计键或增加事件表。</details>
+<details><summary>为什么点两下按钮不能证明并发安全？</summary>这里按顺序处理点击。真实系统中两人可能同时看到最后一个名额。第二阶段要用数据库事务确保检查与写入的一致性，第三阶段再做并发实验。</details>
+</section>
+<section><h2>放进全局设计前，先核对这些假设</h2>
+<p>① 同一学期同一课程只允许选一个班吗？本例按允许一个处理。联合主键只能阻止同班重复记录，跨班限制还要另行检查。</p>
+<p>② 退课后重新选同班要保留所有历史吗？本例更新原行，仅保存最新状态。③ 是否需要保存补考、重修的每次成绩？本例每条选课只保留一个最终分数。</p>
+<p>④ 指导书要求选课、成绩、考勤按学期或学年分区。示例只在班次记录学期，后续物理设计需核对分区键、唯一键及外键的兼容性。这里没有完成分区设计。</p>
+<p>⑤ 班次与教师、排课时间、培养方案、先修课和学籍仍待关联。页面只演示名额、退课与重复选课。</p></section>
+<script>
+const el=id=>document.getElementById(id), rows=[];
+function draw(){el('seats').innerHTML=['101','102'].map(c=>'<tr><td>DB01</td><td>'+c+'</td><td>1</td><td>'+Number(!rows.some(r=>r.c===c&&r.on))+'</td></tr>').join('');el('records').innerHTML=rows.map(r=>'<tr><td>'+(r.n==='张三'?'2026000001':'2026000002')+'</td><td>'+r.n+'</td><td>'+r.c+'</td><td>'+(r.on?'已选':'已退')+'</td></tr>').join('')||'<tr><td colspan="4">暂无选课记录</td></tr>'}
+function act(on){let n=el('who').value,c=el('which').value,r=rows.find(x=>x.n===n&&x.c===c),m;
+if(on&&rows.some(x=>x.n===n&&x.on))m='已选这门课，不能重复选或同时选两个班。';
+else if(on&&rows.some(x=>x.c===c&&x.on))m='该班已满，没有新增记录。';
+else if(!on&&!r?.on)m='没有可退的记录。';
+else{m=on?(r?'重选成功，更新原行。':'选课成功，新增一行。'):'退课成功，保留原行并释放名额。';if(r)r.on=on;else rows.push({n,c,on})}
+el('msg').textContent=n+' · '+c+' 班　'+m;draw()}
+draw()
+</script></html>

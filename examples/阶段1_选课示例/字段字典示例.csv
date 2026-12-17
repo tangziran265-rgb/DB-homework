@@ -1,0 +1,26 @@
+﻿实体与表名,属性与字段名,候选类型,键,非空,含义与规则（含教学假设）
+学生 student,学号 student_no,VARCHAR(10),主键,是,示例限定10位数字，保留前导零
+学生 student,姓名 full_name,VARCHAR(60),,是,去除首尾空格后非空，允许重名
+学生 student,入学年份 entry_year,SMALLINT,,是,示例范围1900至2100
+学生 student,学籍状态 status,VARCHAR(16),,是,示例仅列在读、休学、毕业，待核对完整状态
+学生 student,联系手机 mobile,VARCHAR(20),,否,敏感字段，示例仅存虚构号码
+课程 course,课程号 course_id,VARCHAR(16),主键,是,非空课程编码
+课程 course,课程名 title,VARCHAR(100),,是,非空，可重名
+课程 course,学分 credits,"NUMERIC(3,1)",,是,0至10，暂定同一课程号学分固定
+课程 course,学时 hours,SMALLINT,,是,正整数
+课程 course,课程简介 summary,TEXT,,否,可为空
+开课班次 offering,班次号 offering_id,BIGINT,主键,是,正整数，全校唯一
+开课班次 offering,课程号 course_id,VARCHAR(16),外键→course.course_id,是,课程必须存在
+开课班次 offering,学期 term_start,DATE,,是,用学期起始日期标识，后续核对校历
+开课班次 offering,班序号 section_no,SMALLINT,,是,正整数，课程号、学期、班序号联合唯一
+开课班次 offering,容量 capacity,INTEGER,,是,正整数
+选课 enrollment,学号 student_no,VARCHAR(10),联合主键、外键→student.student_no,是,学生必须存在
+选课 enrollment,班次号 offering_id,BIGINT,联合主键、外键→offering.offering_id,是,班次必须存在
+选课 enrollment,选课时间 enrolled_at,TIMESTAMP,,是,记录最近一次选中时间
+选课 enrollment,选课状态 state,VARCHAR(12),,是,已选、已退、已完成
+选课 enrollment,退课时间 dropped_at,TIMESTAMP,,否,仅已退时必填，不能早于选课时间
+成绩 grade,学号 student_no,VARCHAR(10),联合主键、组合外键①,是,与班次号一同引用选课记录
+成绩 grade,班次号 offering_id,BIGINT,联合主键、组合外键①,是,与学号一同引用选课记录
+成绩 grade,最终分数 score,"NUMERIC(5,2)",,是,0至100，未出分时不建成绩行
+成绩 grade,录入时间 recorded_at,TIMESTAMP,,是,首次录入时间
+成绩 grade,修改时间 revised_at,TIMESTAMP,,否,若填写则不早于录入时间

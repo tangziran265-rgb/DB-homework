@@ -1,0 +1,12 @@
+~$*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.bak
+*.dump
+*.log
+.dbeaver/
+.idea/
+__pycache__/

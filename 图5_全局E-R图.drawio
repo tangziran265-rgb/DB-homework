@@ -1344,10 +1344,10 @@
         <mxCell id="attr1_3" value="成立时间" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="3.0" y="101.0" width="204" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="attr1_4" value="学院代码" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+        <mxCell id="attr1_4" value="教务受理邮箱" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="213.0" y="101.0" width="204" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="attr1_5" value="办学状态" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+        <mxCell id="attr1_5" value="学工受理邮箱" vertex="1" parent="1" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="3.0" y="137.0" width="204" height="36" as="geometry" />
         </mxCell>
         <mxCell id="2" value="" vertex="1" parent="layer" style="rectangle;fillColor=#F6F9FC;strokeColor=#184962;strokeWidth=4;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
@@ -1431,10 +1431,10 @@
         <mxCell id="14" value="" vertex="1" parent="layer" style="rectangle;fillColor=#F6F9FC;strokeColor=#146E68;strokeWidth=4;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="3948.0" y="580.0" width="420" height="252" as="geometry" />
         </mxCell>
-        <mxCell id="attr14_0" value="E14   培养方案课程" vertex="1" parent="14" style="text;fillColor=#146E68;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#FFFFFF;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+        <mxCell id="attr14_0" value="E14   方案课程要求" vertex="1" parent="14" style="text;fillColor=#146E68;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#FFFFFF;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="0.0" y="0.0" width="420" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="attr14_1" value="方案课程编号" vertex="1" parent="14" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=4;fontColor=#874406;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+        <mxCell id="attr14_1" value="要求编号" vertex="1" parent="14" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=4;fontColor=#874406;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="3.0" y="65.0" width="204" height="36" as="geometry" />
         </mxCell>
         <mxCell id="attr14_2" value="修读性质" vertex="1" parent="14" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
@@ -1446,7 +1446,7 @@
         <mxCell id="attr14_4" value="课程模块" vertex="1" parent="14" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="213.0" y="101.0" width="204" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="attr14_5" value="最低合格分数" vertex="1" parent="14" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+        <mxCell id="attr14_5" value="认定最低分" vertex="1" parent="14" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="3.0" y="137.0" width="204" height="36" as="geometry" />
         </mxCell>
         <mxCell id="attr14_6" value="是否允许替代" vertex="1" parent="14" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
@@ -1464,7 +1464,7 @@
         <mxCell id="attr11_2" value="课程名称" vertex="1" parent="11" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="213.0" y="65.0" width="204" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="attr11_3" value="课程类别" vertex="1" parent="11" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+        <mxCell id="attr11_3" value="教学形式" vertex="1" parent="11" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="3.0" y="101.0" width="204" height="36" as="geometry" />
         </mxCell>
         <mxCell id="attr11_4" value="学分" vertex="1" parent="11" style="text;fillColor=none;strokeColor=none;fontSize=24;fontStyle=0;fontColor=#243E53;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
@@ -2483,6 +2483,31 @@
         </mxCell>
         <mxCell id="note" value="课程先修环左侧为前置课，右侧为后续课。选课可暂时没有成绩，学生和教职工均可绑定系统用户。联系属性及多对多拆分见第 2 页。" vertex="1" parent="layer" style="text;fillColor=none;strokeColor=none;fontSize=34;fontStyle=0;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
           <mxGeometry x="70.0" y="5146.1" width="6370" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lownerA" parent="layer" edge="1" source="1" target="owner" style="endArrow=none;startArrow=none;edgeStyle=none;strokeWidth=4;strokeColor=#49667A;exitX=0.5;exitY=0;exitPerimeter=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="462" y="284" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lownerC" parent="layer" edge="1" source="11" target="owner" style="endArrow=none;startArrow=none;edgeStyle=none;strokeWidth=4;strokeColor=#49667A;exitX=0.3;exitY=0;exitPerimeter=0;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4998" y="510" />
+              <mxPoint x="4825" y="510" />
+              <mxPoint x="4825" y="284" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="owner" vertex="1" parent="layer" value="负责" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=25;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2927.0" y="232.0" width="186" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="cownerA" vertex="1" parent="layer" value="1" style="text;fillColor=#FFFFFF;strokeColor=none;fontSize=30;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="441.0" y="517.0" width="42" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="cownerC" vertex="1" parent="layer" value="N" style="text;fillColor=#FFFFFF;strokeColor=none;fontSize=30;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4977.0" y="517.0" width="42" height="42" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

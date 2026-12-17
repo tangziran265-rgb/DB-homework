@@ -21,12 +21,12 @@
 <p>⑤ 班次与教师、排课时间、培养方案、先修课和学籍仍待关联。页面只演示名额、退课与重复选课。</p></section>
 <script>
 const el=id=>document.getElementById(id), rows=[];
-function draw(){el('seats').innerHTML=['101','102'].map(c=>'<tr><td>DB01</td><td>'+c+'</td><td>1</td><td>'+Number(!rows.some(r=>r.c===c&&r.on))+'</td></tr>').join('');el('records').innerHTML=rows.map(r=>'<tr><td>'+(r.n==='张三'?'2026000001':'2026000002')+'</td><td>'+r.n+'</td><td>'+r.c+'</td><td>'+(r.on?'已选':'已退')+'</td></tr>').join('')||'<tr><td colspan="4">暂无选课记录</td></tr>'}
+function draw(){el('seats').innerHTML=['101','102'].map(c=>'<tr><td>DB01</td><td>'+c+'</td><td>1</td><td>'+Number(!rows.some(r=>r.c===c&&r.on))+'</td></tr>').join('');el('records').innerHTML=rows.map(r=>'<tr><td>'+(r.n==='张三'?'2026000001':'2026000002')+'</td><td>'+r.n+'</td><td>'+r.c+'</td><td>'+(r.on?'选课':'退课')+'</td></tr>').join('')||'<tr><td colspan="4">暂无选课记录</td></tr>'}
 function act(on){let n=el('who').value,c=el('which').value,r=rows.find(x=>x.n===n&&x.c===c),m;
 if(on&&rows.some(x=>x.n===n&&x.on))m='已选这门课，不能重复选或同时选两个班。';
 else if(on&&rows.some(x=>x.c===c&&x.on))m='该班已满，没有新增记录。';
 else if(!on&&!r?.on)m='没有可退的记录。';
-else{m=on?(r?'重选成功，更新原行。':'选课成功，新增一行。'):'退课成功，保留原行并释放名额。';if(r)r.on=on;else rows.push({n,c,on})}
+else{m=on?(r?'选课成功，更新原行。':'选课成功，新增一行。'):'退课成功，保留原行并释放名额。';if(r)r.on=on;else rows.push({n,c,on})}
 el('msg').textContent=n+' · '+c+' 班　'+m;draw()}
 draw()
 </script></html>

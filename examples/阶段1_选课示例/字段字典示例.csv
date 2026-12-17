@@ -17,8 +17,8 @@
 选课 enrollment,学号 student_no,VARCHAR(10),联合主键、外键→student.student_no,是,学生必须存在
 选课 enrollment,班次号 offering_id,BIGINT,联合主键、外键→offering.offering_id,是,班次必须存在
 选课 enrollment,选课时间 enrolled_at,TIMESTAMP,,是,记录最近一次选中时间
-选课 enrollment,选课状态 state,VARCHAR(12),,是,已选、已退、已完成
-选课 enrollment,退课时间 dropped_at,TIMESTAMP,,否,仅已退时必填，不能早于选课时间
+选课 enrollment,选课状态 state,VARCHAR(12),,是,选课、退课
+选课 enrollment,退课时间 dropped_at,TIMESTAMP,,否,仅退课时必填，不能早于选课时间
 成绩 grade,学号 student_no,VARCHAR(10),联合主键、组合外键①,是,与班次号一同引用选课记录
 成绩 grade,班次号 offering_id,BIGINT,联合主键、组合外键①,是,与学号一同引用选课记录
 成绩 grade,最终分数 score,"NUMERIC(5,2)",,是,0至100，未出分时不建成绩行

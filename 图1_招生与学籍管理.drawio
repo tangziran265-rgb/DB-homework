@@ -839,6 +839,18 @@
         <mxCell id="note" parent="layer" style="text;fillColor=none;strokeColor=none;fontSize=30;fontStyle=0;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" value="一个专业归属一个学院。每班同一时间仅一名辅导员，历次任职区间不能重叠。行政班级表示当前归属，专业修读记录区分主修、辅修与第二学位。" vertex="1">
           <mxGeometry height="75" width="4040" x="50" y="4202.5" as="geometry" />
         </mxCell>
+        <mxCell id="lextra2" edge="1" parent="layer" source="1" target="1002" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1002" value="学院代码" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="175.0" y="260.0" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="lextra4" edge="1" parent="layer" source="1" target="1004" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="1004" value="办学状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="735.0" y="260.0" width="190" height="62" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

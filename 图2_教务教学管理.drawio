@@ -1,0 +1,1347 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="01 完整属性图">
+    <mxGraphModel pageWidth="5860" pageHeight="4162" grid="0" page="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="layer" parent="0" />
+        <mxCell id="l0" edge="1" parent="layer" source="2" target="r0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="682.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" edge="1" parent="layer" source="13" target="r0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1514.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" edge="1" parent="layer" source="13" target="r1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1882.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" edge="1" parent="layer" source="14" target="r1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2714.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" edge="1" parent="layer" source="11" target="r2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3914.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" edge="1" parent="layer" source="14" target="r2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3082.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" edge="1" parent="layer" source="11" target="r3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4120" y="230" />
+              <mxPoint x="5320" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" value="M" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="458.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l7" edge="1" parent="layer" source="11" target="r3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4552" y="896" />
+              <mxPoint x="5320" y="896" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c7" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4185.97" y="608.81" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l8" edge="1" parent="layer" source="r3" target="pre0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l9" edge="1" parent="layer" source="r3" target="pre1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l10" edge="1" parent="layer" source="2" target="r4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="624.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l11" edge="1" parent="layer" source="45" target="r4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="1468.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l12" edge="1" parent="layer" source="13" target="r5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1615.88" y="610.11" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l13" edge="1" parent="layer" source="45" target="r5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="580.12" y="1481.89" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l14" edge="1" parent="layer" source="45" target="r6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="682.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l15" edge="1" parent="layer" source="21" target="r6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1514.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l16" edge="1" parent="layer" source="12" target="r7" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2714.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l17" edge="1" parent="layer" source="21" target="r7" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1882.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l18" edge="1" parent="layer" source="12" target="r8" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3082.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l19" edge="1" parent="layer" source="15" target="r8" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3914.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l20" edge="1" parent="layer" source="11" target="r9" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="624.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l21" edge="1" parent="layer" source="15" target="r9" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="1468.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l22" edge="1" parent="layer" source="5" target="r10" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="M" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5114.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l23" edge="1" parent="layer" source="15" target="r10" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4282.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l24" edge="1" parent="layer" source="r10" target="teach0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l25" edge="1" parent="layer" source="r10" target="teach1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l26" edge="1" parent="layer" source="4" target="r11" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="2508.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l27" edge="1" parent="layer" source="45" target="r11" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="1634.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l28" edge="1" parent="layer" source="4" target="r12" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="681.35" y="2624.92" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l29" edge="1" parent="layer" source="18" target="r12" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1514.66" y="2779.78" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l30" edge="1" parent="layer" source="15" target="r13" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3983.43" y="1613.73" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l31" edge="1" parent="layer" source="18" target="r13" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1819.94" y="2752.42" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l32" edge="1" parent="layer" source="18" target="r14" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1881.17" y="2852.47" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l33" edge="1" parent="layer" source="20" target="r14" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2714.83" y="3027.53" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l34" edge="1" parent="layer" source="17" target="r15" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3914.0" y="3066.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l35" edge="1" parent="layer" source="20" target="r15" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3082.0" y="3066.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l36" edge="1" parent="layer" source="15" target="r16" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="1634.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l37" edge="1" parent="layer" source="17" target="r16" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="2983.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l38" edge="1" parent="layer" source="16" target="r17" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5136.7" y="3433.01" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l39" edge="1" parent="layer" source="17" target="r17" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4259.3" y="3122.99" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l40" edge="1" parent="layer" source="18" target="r18" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1633.06" y="2887.17" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l41" edge="1" parent="layer" source="19" target="r18" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1162.94" y="3416.83" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l42" edge="1" parent="layer" source="4" target="a4_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l43" edge="1" parent="layer" source="4" target="a4_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l44" edge="1" parent="layer" source="4" target="a4_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l45" edge="1" parent="layer" source="4" target="a4_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l46" edge="1" parent="layer" source="4" target="a4_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l47" edge="1" parent="layer" source="4" target="a4_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l48" edge="1" parent="layer" source="4" target="a4_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l49" edge="1" parent="layer" source="4" target="a4_7" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l50" edge="1" parent="layer" source="4" target="a4_8" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51" edge="1" parent="layer" source="13" target="a13_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l52" edge="1" parent="layer" source="13" target="a13_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l53" edge="1" parent="layer" source="13" target="a13_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l54" edge="1" parent="layer" source="13" target="a13_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l55" edge="1" parent="layer" source="13" target="a13_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l56" edge="1" parent="layer" source="13" target="a13_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l57" edge="1" parent="layer" source="13" target="a13_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l58" edge="1" parent="layer" source="11" target="a11_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l59" edge="1" parent="layer" source="11" target="a11_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l60" edge="1" parent="layer" source="11" target="a11_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l61" edge="1" parent="layer" source="11" target="a11_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l62" edge="1" parent="layer" source="11" target="a11_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l63" edge="1" parent="layer" source="11" target="a11_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l64" edge="1" parent="layer" source="11" target="a11_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l65" edge="1" parent="layer" source="45" target="a45_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l66" edge="1" parent="layer" source="45" target="a45_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l67" edge="1" parent="layer" source="45" target="a45_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l68" edge="1" parent="layer" source="45" target="a45_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l69" edge="1" parent="layer" source="45" target="a45_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l70" edge="1" parent="layer" source="45" target="a45_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l71" edge="1" parent="layer" source="45" target="a45_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l72" edge="1" parent="layer" source="21" target="a21_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l73" edge="1" parent="layer" source="21" target="a21_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l74" edge="1" parent="layer" source="21" target="a21_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l75" edge="1" parent="layer" source="21" target="a21_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l76" edge="1" parent="layer" source="21" target="a21_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l77" edge="1" parent="layer" source="21" target="a21_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l78" edge="1" parent="layer" source="21" target="a21_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l79" edge="1" parent="layer" source="12" target="a12_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l80" edge="1" parent="layer" source="12" target="a12_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l81" edge="1" parent="layer" source="12" target="a12_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l82" edge="1" parent="layer" source="12" target="a12_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l83" edge="1" parent="layer" source="12" target="a12_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l84" edge="1" parent="layer" source="12" target="a12_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l85" edge="1" parent="layer" source="12" target="a12_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l86" edge="1" parent="layer" source="5" target="a5_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l87" edge="1" parent="layer" source="5" target="a5_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l88" edge="1" parent="layer" source="5" target="a5_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l89" edge="1" parent="layer" source="5" target="a5_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l90" edge="1" parent="layer" source="5" target="a5_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l91" edge="1" parent="layer" source="5" target="a5_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l92" edge="1" parent="layer" source="5" target="a5_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l93" edge="1" parent="layer" source="17" target="a17_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l94" edge="1" parent="layer" source="17" target="a17_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l95" edge="1" parent="layer" source="17" target="a17_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l96" edge="1" parent="layer" source="17" target="a17_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l97" edge="1" parent="layer" source="17" target="a17_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l98" edge="1" parent="layer" source="17" target="a17_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l99" edge="1" parent="layer" source="17" target="a17_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l100" edge="1" parent="layer" source="19" target="a19_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l101" edge="1" parent="layer" source="19" target="a19_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l102" edge="1" parent="layer" source="19" target="a19_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l103" edge="1" parent="layer" source="19" target="a19_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l104" edge="1" parent="layer" source="19" target="a19_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l105" edge="1" parent="layer" source="19" target="a19_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l106" edge="1" parent="layer" source="19" target="a19_6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l107" edge="1" parent="layer" source="2" target="a2_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l108" edge="1" parent="layer" source="2" target="a2_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l109" edge="1" parent="layer" source="2" target="a2_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l110" edge="1" parent="layer" source="2" target="a2_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l111" edge="1" parent="layer" source="2" target="a2_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l112" edge="1" parent="layer" source="2" target="a2_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l113" edge="1" parent="layer" source="14" target="a14_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l114" edge="1" parent="layer" source="14" target="a14_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l115" edge="1" parent="layer" source="14" target="a14_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l116" edge="1" parent="layer" source="14" target="a14_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l117" edge="1" parent="layer" source="14" target="a14_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l118" edge="1" parent="layer" source="14" target="a14_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l119" edge="1" parent="layer" source="15" target="a15_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l120" edge="1" parent="layer" source="15" target="a15_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l121" edge="1" parent="layer" source="15" target="a15_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l122" edge="1" parent="layer" source="15" target="a15_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l123" edge="1" parent="layer" source="15" target="a15_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l124" edge="1" parent="layer" source="15" target="a15_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l125" edge="1" parent="layer" source="18" target="a18_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l126" edge="1" parent="layer" source="18" target="a18_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l127" edge="1" parent="layer" source="18" target="a18_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l128" edge="1" parent="layer" source="18" target="a18_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l129" edge="1" parent="layer" source="18" target="a18_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l130" edge="1" parent="layer" source="18" target="a18_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l131" edge="1" parent="layer" source="20" target="a20_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l132" edge="1" parent="layer" source="20" target="a20_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l133" edge="1" parent="layer" source="20" target="a20_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l134" edge="1" parent="layer" source="20" target="a20_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l135" edge="1" parent="layer" source="20" target="a20_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l136" edge="1" parent="layer" source="20" target="a20_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l137" edge="1" parent="layer" source="16" target="a16_0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l138" edge="1" parent="layer" source="16" target="a16_1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l139" edge="1" parent="layer" source="16" target="a16_2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l140" edge="1" parent="layer" source="16" target="a16_3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l141" edge="1" parent="layer" source="16" target="a16_4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l142" edge="1" parent="layer" source="16" target="a16_5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#90A7B9;strokeWidth=2;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2" value="专业" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="375.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="培养方案" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1575.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="培养方案课程" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2775.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="课程" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3975.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="45" value="专业修读记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="375.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="学业统计记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1575.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="学期" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2775.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="开课班次" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3975.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="教职工" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5175.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="学生" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="375.0" y="2569.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="选课记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1575.0" y="2792.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="考勤记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2775.0" y="3044.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="排课记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3975.0" y="3044.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="教室" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5175.0" y="3468.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="成绩记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="975.0" y="3468.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" value="制订" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="包含" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2233.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="纳入" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3433.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" value="先修" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5233.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="pre0" value="最低成绩" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4937.0" y="532.0" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="pre1" value="是否强制" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5513.0" y="532.0" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" value="对应" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="433.0" y="1014.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" value="适用" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="1014.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" value="汇总" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" value="归档" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2233.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r8" value="安排" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3433.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" value="开设" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4033.0" y="1014.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" value="讲授" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4693.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="teach0" value="授课职责" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4685.0" y="1320.0" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="teach1" value="授课学时" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4685.0" y="1764.0" width="190" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="r11" value="具有" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="433.0" y="2039.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r12" value="提交" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="2670.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r13" value="接收" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2833.0" y="2176.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r14" value="对应" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2233.0" y="2908.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r15" value="考勤" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3433.0" y="3034.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r16" value="排定" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4033.0" y="2276.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r17" value="容纳" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4633.0" y="3246.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r18" value="产生" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1333.0" y="3120.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_0" value="学号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="231.0" y="2350.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_1" value="姓名" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="617.0" y="2812.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_2" value="性别" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="127.0" y="2731.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_3" value="出生日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="721.0" y="2431.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_4" value="身份证号" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="350.0" y="2850.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_5" value="民族" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="78.0" y="2524.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_6" value="手机号" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="778.0" y="2567.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_7" value="入学日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="78.0" y="2638.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a4_8" value="学籍状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="644.0" y="2318.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_0" value="方案编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1624.0" y="256.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_1" value="方案名称" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1624.0" y="806.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_2" value="适用年级" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1961.0" y="616.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_3" value="版本号" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1287.0" y="616.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_4" value="毕业最低学分" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1338.0" y="369.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_5" value="学期学分上限" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1910.0" y="369.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a13_6" value="生效日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1847.0" y="745.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_0" value="课程编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3831.0" y="300.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_1" value="课程名称" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4366.0" y="602.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_2" value="课程类别" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3816.0" y="753.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_3" value="学分" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4232.0" y="309.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_4" value="总学时" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3687.0" y="446.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_5" value="课程简介" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3687.0" y="616.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a11_6" value="课程状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4354.0" y="432.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a45_0" value="修读编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="231.0" y="1310.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a45_1" value="修读类型" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="617.0" y="1772.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a45_2" value="修读开始日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="127.0" y="1691.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a45_3" value="修读结束日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="761.0" y="1456.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a45_4" value="修读状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="78.0" y="1484.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a45_5" value="取得资格日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="761.0" y="1626.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a45_6" value="结束原因" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="78.0" y="1598.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a21_0" value="统计编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1624.0" y="1266.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a21_1" value="统计时间" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1624.0" y="1816.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a21_2" value="累计学分" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;dashed=1;dashPattern=5 3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1961.0" y="1626.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a21_3" value="平均绩点" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;dashed=1;dashPattern=5 3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1287.0" y="1626.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a21_4" value="班级排名" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;dashed=1;dashPattern=5 3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1338.0" y="1379.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a21_5" value="专业排名" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;dashed=1;dashPattern=5 3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1910.0" y="1379.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a21_6" value="统计范围" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1847.0" y="1755.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_0" value="学期编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2824.0" y="1266.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_1" value="学年" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2824.0" y="1816.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_2" value="学期名称" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3161.0" y="1626.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_3" value="开始日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2487.0" y="1626.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_4" value="结束日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2538.0" y="1379.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_5" value="选课开始时间" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3110.0" y="1379.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a12_6" value="选课结束时间" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3047.0" y="1755.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_0" value="工号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5224.0" y="1266.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_1" value="姓名" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5224.0" y="1816.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_2" value="性别" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5578.0" y="1541.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_3" value="职称" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4887.0" y="1626.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_4" value="联系电话" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4938.0" y="1379.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_5" value="电子邮箱" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5474.0" y="1735.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a5_6" value="在职状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5474.0" y="1347.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a17_0" value="排课编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3831.0" y="2825.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a17_1" value="星期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4217.0" y="3287.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a17_2" value="开始节次" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3727.0" y="3206.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a17_3" value="结束节次" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4321.0" y="2906.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a17_4" value="起始周" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3950.0" y="3325.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a17_5" value="结束周" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4376.0" y="3085.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a17_6" value="单双周类型" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3687.0" y="2971.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a19_0" value="成绩编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1024.0" y="3205.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a19_1" value="平时成绩" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1024.0" y="3755.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a19_2" value="期末成绩" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1378.0" y="3480.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a19_3" value="总评成绩" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="670.0" y="3480.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a19_4" value="课程绩点" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;dashed=1;dashPattern=5 3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1274.0" y="3674.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a19_5" value="录入时间" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="774.0" y="3674.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a19_6" value="成绩状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="774.0" y="3286.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_0" value="专业编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="424.0" y="256.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_1" value="专业名称" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="617.0" y="762.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_2" value="培养层次" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="87.0" y="616.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_3" value="基本学制" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="761.0" y="446.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_4" value="授予学位" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="138.0" y="369.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a2_5" value="专业状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="231.0" y="762.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a14_0" value="方案课程编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2824.0" y="256.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a14_1" value="修读性质" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2824.0" y="806.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a14_2" value="建议修读学期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3161.0" y="616.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a14_3" value="课程模块" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2487.0" y="616.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a14_4" value="最低合格分数" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2538.0" y="369.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a14_5" value="是否允许替代" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3110.0" y="369.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a15_0" value="班次编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3831.0" y="1310.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a15_1" value="教学班名称" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4217.0" y="1772.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a15_2" value="容量上限" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4321.0" y="1391.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a15_3" value="剩余名额" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;dashed=1;dashPattern=5 3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4361.0" y="1626.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a15_4" value="开课状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3687.0" y="1456.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a15_5" value="考核方式" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4244.0" y="1278.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a18_0" value="选课编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1624.0" y="2529.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a18_1" value="选课时间" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1624.0" y="3079.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a18_2" value="选课状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1978.0" y="2804.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a18_3" value="选课方式" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1270.0" y="2818.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a18_4" value="退课时间" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1874.0" y="2998.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a18_5" value="修读类型" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1361.0" y="2620.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a20_0" value="考勤编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2824.0" y="2781.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a20_1" value="考勤日期" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2824.0" y="3331.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a20_2" value="考勤时间" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2470.0" y="3056.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a20_3" value="考勤状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3161.0" y="3141.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a20_4" value="签到方式" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3110.0" y="2894.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a20_5" value="备注" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2574.0" y="3250.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a16_0" value="教室编号" vertex="1" parent="layer" style="ellipse;fillColor=#FFF1CA;strokeColor=#BA8528;fontColor=#70480B;fontSize=24;fontStyle=4;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5224.0" y="3205.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a16_1" value="教学楼" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5224.0" y="3755.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a16_2" value="房间号" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5578.0" y="3480.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a16_3" value="座位容量" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4870.0" y="3480.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a16_4" value="教室类型" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5474.0" y="3674.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="a16_5" value="使用状态" vertex="1" parent="layer" style="ellipse;fillColor=#F4F8FC;strokeColor=#7996AD;fontColor=#203F58;fontSize=24;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4974.0" y="3674.0" width="192" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="heading" value="图 2    教务教学管理 E-R 图" vertex="1" parent="layer" style="text;fillColor=none;strokeColor=none;fontSize=51;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="60.0" y="20.0" width="5740" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="key" value="矩形表示实体，菱形表示联系。金色下划线表示键属性。虚线椭圆表示派生属性。1、M、N 表示最大基数。" vertex="1" parent="layer" style="text;fillColor=#EDF5FA;strokeColor=none;fontSize=31;fontStyle=0;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="50.0" y="3972.0" width="5760" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="先修关系上支为前置课，下支为后续课。每次退选保留记录，同一学生同一班次最多一条有效选课。未出分时允许没有成绩。" vertex="1" parent="layer" style="text;fillColor=none;strokeColor=none;fontSize=31;fontStyle=0;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="45.0" y="4055.0" width="5770" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="02 联系核对图">
+    <mxGraphModel pageWidth="5860" pageHeight="4162" grid="0" page="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="layer" parent="0" />
+        <mxCell id="l0" edge="1" parent="layer" source="2" target="r0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c0" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="682.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" edge="1" parent="layer" source="13" target="r0" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1514.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" edge="1" parent="layer" source="13" target="r1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1882.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" edge="1" parent="layer" source="14" target="r1" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2714.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" edge="1" parent="layer" source="11" target="r2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3914.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" edge="1" parent="layer" source="14" target="r2" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3082.0" y="541.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" edge="1" parent="layer" source="11" target="r3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4120" y="230" />
+              <mxPoint x="5320" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c6" value="M" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="458.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l7" edge="1" parent="layer" source="11" target="r3" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4552" y="896" />
+              <mxPoint x="5320" y="896" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c7" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4185.97" y="608.81" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l10" edge="1" parent="layer" source="2" target="r4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="624.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l11" edge="1" parent="layer" source="45" target="r4" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="1468.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l12" edge="1" parent="layer" source="13" target="r5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1615.88" y="610.11" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l13" edge="1" parent="layer" source="45" target="r5" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="580.12" y="1481.89" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l14" edge="1" parent="layer" source="45" target="r6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="682.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l15" edge="1" parent="layer" source="21" target="r6" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1514.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l16" edge="1" parent="layer" source="12" target="r7" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2714.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l17" edge="1" parent="layer" source="21" target="r7" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1882.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l18" edge="1" parent="layer" source="12" target="r8" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3082.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l19" edge="1" parent="layer" source="15" target="r8" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3914.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l20" edge="1" parent="layer" source="11" target="r9" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="624.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l21" edge="1" parent="layer" source="15" target="r9" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="1468.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l22" edge="1" parent="layer" source="5" target="r10" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" value="M" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5114.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l23" edge="1" parent="layer" source="15" target="r10" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4282.0" y="1551.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l26" edge="1" parent="layer" source="4" target="r11" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c26" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="2508.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l27" edge="1" parent="layer" source="45" target="r11" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="498.0" y="1634.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l28" edge="1" parent="layer" source="4" target="r12" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c28" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="681.35" y="2624.92" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l29" edge="1" parent="layer" source="18" target="r12" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1514.66" y="2779.78" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l30" edge="1" parent="layer" source="15" target="r13" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3983.43" y="1613.73" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l31" edge="1" parent="layer" source="18" target="r13" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1819.94" y="2752.42" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l32" edge="1" parent="layer" source="18" target="r14" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1881.17" y="2852.47" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l33" edge="1" parent="layer" source="20" target="r14" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c33" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2714.83" y="3027.53" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l34" edge="1" parent="layer" source="17" target="r15" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c34" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3914.0" y="3066.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l35" edge="1" parent="layer" source="20" target="r15" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c35" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3082.0" y="3066.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l36" edge="1" parent="layer" source="15" target="r16" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="1634.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l37" edge="1" parent="layer" source="17" target="r16" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4098.0" y="2983.0" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l38" edge="1" parent="layer" source="16" target="r17" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5136.7" y="3433.01" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l39" edge="1" parent="layer" source="17" target="r17" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" value="N" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4259.3" y="3122.99" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l40" edge="1" parent="layer" source="18" target="r18" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1633.06" y="2887.17" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="l41" edge="1" parent="layer" source="19" target="r18" style="endArrow=none;startArrow=none;edgeStyle=none;strokeColor=#49667A;strokeWidth=4;labelBackgroundColor=default;defaultLabelBackgroundColor=page;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" value="1" vertex="1" parent="layer" style="text;fillColor=#ffffff;strokeColor=none;fontSize=31;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1162.94" y="3416.83" width="44" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="2" value="专业" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="375.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="培养方案" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1575.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="培养方案课程" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2775.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="课程" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3975.0" y="519.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="45" value="专业修读记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="375.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="学业统计记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1575.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="学期" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2775.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="开课班次" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3975.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="教职工" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5175.0" y="1529.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="学生" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="375.0" y="2569.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="选课记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1575.0" y="2792.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="考勤记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2775.0" y="3044.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="排课记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3975.0" y="3044.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="教室" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5175.0" y="3468.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="成绩记录" vertex="1" parent="layer" style="rectangle;fillColor=#164762;strokeColor=#164762;fontColor=#FFFFFF;fontSize=31;fontStyle=1;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="975.0" y="3468.0" width="290" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="r0" value="制订" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="包含" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2233.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="纳入" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3433.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" value="先修" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="5233.0" y="509.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" value="对应" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="433.0" y="1014.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" value="适用" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="1014.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" value="汇总" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" value="归档" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2233.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r8" value="安排" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3433.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" value="开设" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4033.0" y="1014.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" value="讲授" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4693.0" y="1519.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r11" value="具有" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="433.0" y="2039.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r12" value="提交" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1033.0" y="2670.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r13" value="接收" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2833.0" y="2176.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r14" value="对应" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="2233.0" y="2908.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r15" value="考勤" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="3433.0" y="3034.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r16" value="排定" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4033.0" y="2276.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r17" value="容纳" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="4633.0" y="3246.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="r18" value="产生" vertex="1" parent="layer" style="rhombus;fillColor=#DDF4ED;strokeColor=#207964;fontColor=#12594C;fontSize=26;fontStyle=0;strokeWidth=3;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="1333.0" y="3120.0" width="174" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="heading" value="图 2    教务教学管理 E-R 图    /    联系核对版" vertex="1" parent="layer" style="text;fillColor=none;strokeColor=none;fontSize=51;fontStyle=1;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="60.0" y="20.0" width="5740" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="key" value="矩形表示实体，菱形表示联系。1、M、N 表示最大基数。" vertex="1" parent="layer" style="text;fillColor=#EDF5FA;strokeColor=none;fontSize=31;fontStyle=0;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="50.0" y="3972.0" width="5760" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="先修关系上支为前置课，下支为后续课。每次退选保留记录，同一学生同一班次最多一条有效选课。未出分时允许没有成绩。" vertex="1" parent="layer" style="text;fillColor=none;strokeColor=none;fontSize=31;fontStyle=0;fontColor=#164762;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;">
+          <mxGeometry x="45.0" y="4055.0" width="5770" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

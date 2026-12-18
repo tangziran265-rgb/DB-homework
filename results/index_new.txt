@@ -1,0 +1,8 @@
+select count(*) from attendance where state='缺勤' and occurs>=date '2026-02-20' and occurs<date '2026-03-20'
+Aggregate  (cost=10697.96..10697.97 rows=1 width=8) (actual time=3.199..3.199 rows=1 loops=1)
+  ->  Bitmap Heap Scan on attendance  (cost=150.55..10684.96 rows=5200 width=0) (actual time=0.870..2.627 rows=5650 loops=1)
+        Recheck Cond: (((state)::text = '缺勤'::text) AND (occurs >= '2026-02-20'::date) AND (occurs < '2026-03-20'::date))
+        Heap Blocks: exact=1186
+        ->  Bitmap Index Scan on ix_absent_date  (cost=0.00..149.25 rows=5200 width=0) (actual time=0.741..0.741 rows=5650 loops=1)
+              Index Cond: (((state)::text = '缺勤'::text) AND (occurs >= '2026-02-20'::date) AND (occurs < '2026-03-20'::date))
+Total runtime: 3.260 ms

@@ -1,0 +1,15 @@
+select m.college_id,avg(g.qualified::int) from graduation g join study s on g.study_id=s.id join major m on m.id=s.major_id group by 1
+HashAggregate  (cost=368.71..368.86 rows=12 width=41) (actual time=4.857..4.860 rows=12 loops=1)
+  Group By Key: m.college_id
+  ->  Hash Join  (cost=142.28..338.71 rows=4000 width=9) (actual time=1.246..3.704 rows=4000 loops=1)
+        Hash Cond: (s.id = g.study_id)
+        ->  Hash Join  (cost=2.28..143.71 rows=4000 width=16) (actual time=0.099..1.536 rows=4000 loops=1)
+              Hash Cond: (s.major_id = m.id)
+              ->  Seq Scan on study s  (cost=0.00..90.00 rows=4000 width=16) (actual time=0.003..0.345 rows=4000 loops=1)
+              ->  Hash  (cost=1.57..1.57 rows=57 width=16) (actual time=0.019..0.019 rows=57 loops=1)
+                     Buckets: 32768  Batches: 1  Memory Usage: 259kB
+                    ->  Seq Scan on major m  (cost=0.00..1.57 rows=57 width=16) (actual time=0.003..0.008 rows=57 loops=1)
+        ->  Hash  (cost=90.00..90.00 rows=4000 width=9) (actual time=1.095..1.095 rows=4000 loops=1)
+               Buckets: 32768  Batches: 1  Memory Usage: 444kB
+              ->  Seq Scan on graduation g  (cost=0.00..90.00 rows=4000 width=9) (actual time=0.003..0.527 rows=4000 loops=1)
+Total runtime: 4.936 ms

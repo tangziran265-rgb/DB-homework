@@ -1,0 +1,14 @@
+select count(*) from attendance where term_id=20262 and state='迟到'
+Aggregate  (cost=4881.39..4881.40 rows=1 width=8) (actual time=26.718..26.718 rows=1 loops=1)
+  ->  Partition Iterator  (cost=1214.83..4859.63 rows=8705 width=0) (actual time=6.667..25.976 rows=8689 loops=1)
+        Iterations: 1
+        ->  Partitioned Bitmap Heap Scan on attendance  (cost=1214.83..4859.63 rows=8705 width=0) (actual time=6.662..25.189 rows=8689 loops=1)
+              Recheck Cond: (term_id = 20262)
+              Filter: ((state)::text = '迟到'::text)
+              Rows Removed by Filter: 111311
+              Heap Blocks: exact=1482
+              Selected Partitions:  6
+              ->  Partitioned Bitmap Index Scan on attendance_pkey  (cost=0.00..1212.65 rows=119520 width=0) (actual time=6.469..6.469 rows=120000 loops=1)
+                    Index Cond: (term_id = 20262)
+                    Selected Partitions:  6
+Total runtime: 26.821 ms

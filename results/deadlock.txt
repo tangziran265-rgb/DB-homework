@@ -1,0 +1,3 @@
+deadlock detected
+Process 281471681468576 waits for ShareLock on transaction 14175; blocked by process 281471246833824.
+	Process 281471246833824 waits for ShareLock on transaction 14174; blocked by process 281471681468576.

@@ -1,0 +1,24 @@
+select * from v_transcript where student_id=202 order by term_id
+Sort  (cost=714.60..714.62 rows=6 width=64) (actual time=1.872..1.874 rows=60 loops=1)
+  Sort Key: e.term_id
+  Sort Method: quicksort  Memory: 34kB
+  ->  Nested Loop  (cost=4.71..714.52 rows=6 width=64) (actual time=0.063..1.827 rows=60 loops=1)
+        ->  Nested Loop  (cost=4.71..710.52 rows=6 width=50) (actual time=0.060..1.709 rows=60 loops=1)
+              ->  Nested Loop  (cost=4.71..705.59 rows=6 width=42) (actual time=0.057..1.589 rows=60 loops=1)
+                    ->  Bitmap Heap Scan on enrollment e  (cost=4.71..216.62 rows=59 width=32) (actual time=0.037..0.080 rows=60 loops=1)
+                          Recheck Cond: (student_id = 202)
+                          Filter: ((state)::text = '选课'::text)
+                          Heap Blocks: exact=5
+                          ->  Bitmap Index Scan on ix_enrollment_student_id  (cost=0.00..4.69 rows=59 width=0) (actual time=0.016..0.016 rows=60 loops=1)
+                                Index Cond: (student_id = 202)
+                    ->  Partition Iterator  (cost=0.00..8.28 rows=1 width=34) (actual time=0.723..1.392 rows=60 loops=60)
+                          Iterations: 8
+                          ->  Partitioned Index Scan using grade_term_id_enrollment_id_key on grade g  (cost=0.00..8.28 rows=1 width=34) (actual time=0.703..0.714 rows=60 loops=480)
+                                Index Cond: ((term_id = e.term_id) AND (enrollment_id = e.id))
+                                Filter: ((state)::text = '已发布'::text)
+                                Selected Partitions:  1..8
+              ->  Index Scan using offering_pkey on offering o  (cost=0.00..0.81 rows=1 width=16) (actual time=0.077..0.086 rows=60 loops=60)
+                    Index Cond: (id = e.offering_id)
+        ->  Index Scan using course_pkey on course c  (cost=0.00..0.66 rows=1 width=22) (actual time=0.070..0.088 rows=60 loops=60)
+              Index Cond: (id = o.course_id)
+Total runtime: 1.989 ms

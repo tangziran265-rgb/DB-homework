@@ -1,0 +1,4 @@
+Baseline by client elapsed time (ms), before optimization
+('rewrite_old', 311.491)
+('prune_old', 311.142)
+('index_old', 41.021)

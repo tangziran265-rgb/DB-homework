@@ -1,0 +1,67 @@
+version
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+ (openGauss 5.0.0 build a07d57c3) compiled at 2023-03-29 03:08:05 commit 0 last mr   on aarch64-unknown-linux-gnu, compiled by g++ (GCC) 7.3.0, 64-bit
+(1 row)
+
+ log_min_duration_statement
+----------------------------
+ 200ms
+(1 row)
+
+ max_connections
+-----------------
+ 65
+(1 row)
+
+ shared_buffers
+----------------
+ 128MB
+(1 row)
+
+ work_mem
+----------
+ 4MB
+(1 row)
+
+ count
+-------
+    24
+(1 row)
+
+INSERT 0 60
+INSERT 0 60
+INSERT 0 240000
+INSERT 0 240000
+INSERT 0 1200000
+INSERT 0 175716
+INSERT 0 4000
+INSERT 0 4000
+INSERT 0 20000
+INSERT 0 48000
+ANALYZE
+total time: 154117  ms
+ result_code
+-------------
+           0
+(1 row)
+ROLLBACK
+total time: 3196  ms
+ count
+-------
+  4000
+(1 row)
+
+  count
+---------
+ 1200000
+(1 row)
+
+ count
+--------
+ 240000
+(1 row)
+
+ count
+--------
+ 240401
+(1 row)

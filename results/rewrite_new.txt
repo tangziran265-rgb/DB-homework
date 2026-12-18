@@ -1,0 +1,26 @@
+select s.id,count(a.id) from student s left join enrollment e on e.student_id=s.id left join attendance a on a.term_id=e.term_id and a.enrollment_id=e.id and a.state='缺勤' where s.id<=100 group by s.id order by s.id
+Sort  (cost=29003.56..29003.81 rows=100 width=24) (actual time=245.488..245.492 rows=100 loops=1)
+  Sort Key: s.id
+  Sort Method: quicksort  Memory: 31kB
+  ->  HashAggregate  (cost=28999.24..29000.24 rows=100 width=24) (actual time=245.439..245.452 rows=100 loops=1)
+        Group By Key: s.id
+        ->  Nested Loop Left Join  (cost=12.25..28969.24 rows=5999 width=16) (actual time=0.256..243.558 rows=6065 loops=1)
+              ->  Hash Right Join  (cost=12.25..6187.24 rows=5999 width=24) (actual time=0.135..69.807 rows=6065 loops=1)
+                    Hash Cond: (e.student_id = s.id)
+                    ->  Partition Iterator  (cost=0.00..5365.00 rows=240000 width=24) (actual time=0.010..38.669 rows=240301 loops=1)
+                          Iterations: 8
+                          ->  Partitioned Seq Scan on enrollment e  (cost=0.00..5365.00 rows=240000 width=24) (actual time=0.016..18.094 rows=240301 loops=8)
+                                Selected Partitions:  1..8
+                    ->  Hash  (cost=11.00..11.00 rows=100 width=8) (actual time=0.059..0.059 rows=100 loops=1)
+                           Buckets: 32768  Batches: 1  Memory Usage: 260kB
+                          ->  Index Only Scan using student_pkey on student s  (cost=0.00..11.00 rows=100 width=8) (actual time=0.008..0.037 rows=100 loops=1)
+                                Index Cond: (id <= 100)
+                                Heap Fetches: 100
+              ->  Partition Iterator  (cost=0.00..3.78 rows=2 width=24) (actual time=140.819..163.472 rows=1770 loops=6065)
+                    Iterations: 8
+                    ->  Partitioned Index Scan using attendance_term_id_enrollment_id_timetable_id_occurs_key on attendance a  (cost=0.00..3.78 rows=2 width=24) (actual time=96.247..99.066 rows=1770 loops=48520)
+                          Index Cond: ((term_id = e.term_id) AND (enrollment_id = e.id))
+                          Filter: ((state)::text = '缺勤'::text)
+                          Rows Removed by Filter: 28230
+                          Selected Partitions:  1..8
+Total runtime: 245.643 ms

@@ -10,3 +10,8 @@
 .dbeaver/
 .idea/
 __pycache__/
+
+/examples/
+*.inspect.ndjson
+*.tgz
+.venv/

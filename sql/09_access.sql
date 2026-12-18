@@ -1,0 +1,35 @@
+SET search_path TO registry,teaching,affairs,public;
+-- 演练身份预先创建为非管理员，用 current_user 绑定工号或学号。行策略和列权限分别生效。
+REVOKE CREATE ON SCHEMA public FROM PUBLIC;
+REVOKE ALL ON FUNCTION choose_course(bigint,bigint) FROM PUBLIC;
+REVOKE ALL ON FUNCTION sp_change(bigint,bigint,boolean,varchar) FROM PUBLIC;
+REVOKE ALL ON FUNCTION sp_choose(bigint,bigint) FROM PUBLIC;
+GRANT USAGE ON SCHEMA registry,teaching,affairs,public TO r_stu,r_lect,r_advisor,r_secretary,r_dean,r_dorm,r_cash,r_admin,r_office;
+INSERT INTO account SELECT 10000+id,'s'||id,'禁用本地口令','有效',current_timestamp,null,id,null FROM student;
+INSERT INTO account SELECT 20000+id,'t'||id,'禁用本地口令','有效',current_timestamp,null,null,id FROM staff;
+UPDATE account SET login_name='r_stu' WHERE student_id=1;
+UPDATE account SET login_name='r_lect' WHERE staff_id=1;
+CREATE VIEW v_student AS SELECT s.id,s.name,s.entered,s.state,s.cohort_id FROM student s JOIN account a ON s.id=a.student_id WHERE a.login_name=current_user;
+CREATE VIEW v_lect AS SELECT e.term_id,e.offering_id,e.student_id,s.name FROM teaching.teaching t JOIN enrollment e ON t.offering_id=e.offering_id JOIN student s ON s.id=e.student_id
+ JOIN account a ON a.staff_id=t.staff_id WHERE a.login_name=current_user AND e.state='选课';
+CREATE VIEW v_advisor AS SELECT s.id,s.name,s.state,s.cohort_id FROM student s JOIN advisor a ON s.cohort_id=a.cohort_id WHERE a.staff_id=1 AND a.ends IS NULL;
+CREATE VIEW v_secretary AS SELECT m.id,m.kind,m.review,m.applied FROM movement m JOIN cohort c ON c.id=m.old_class JOIN major d ON d.id=c.major_id WHERE d.college_id=1;
+CREATE VIEW v_dean AS SELECT term_id,course_id,sum(capacity) capacity_sum,sum(seats) available FROM offering GROUP BY term_id,course_id;
+CREATE VIEW v_dorm AS SELECT dorm_id,bed_no,student_id,starts,ends FROM stay;
+CREATE VIEW v_cash AS SELECT id,student_id,balance,state FROM card;
+CREATE VIEW v_admin AS SELECT id,login_name,state,last_login FROM account;
+CREATE VIEW v_office AS SELECT o.id,o.term_id,t.weekday,t.room_id,t.state FROM offering o JOIN course c ON c.id=o.course_id LEFT JOIN timetable t ON t.offering_id=o.id WHERE c.college_id=1;
+GRANT SELECT ON v_student TO r_stu;
+GRANT SELECT ON v_lect TO r_lect;
+GRANT SELECT ON v_advisor TO r_advisor;
+GRANT SELECT ON v_secretary TO r_secretary;
+GRANT SELECT ON v_dean TO r_dean;
+GRANT SELECT ON v_dorm TO r_dorm;
+GRANT SELECT ON v_cash TO r_cash;
+GRANT SELECT ON v_admin TO r_admin;
+GRANT SELECT ON v_office TO r_office;
+ALTER TABLE student ENABLE ROW LEVEL SECURITY;
+CREATE ROW LEVEL SECURITY POLICY self_read ON student FOR SELECT TO r_stu USING (id=1);
+CREATE ROW LEVEL SECURITY POLICY service_read ON student FOR ALL TO labrunner USING (true);
+GRANT SELECT(id,name,state) ON student TO r_stu;
+GRANT SELECT ON registry.v_student,registry.v_lect TO labrunner;

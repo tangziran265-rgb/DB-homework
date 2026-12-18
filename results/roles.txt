@@ -1,0 +1,19 @@
+r_stu select count(*) from registry.v_student (1,)
+r_stu select identity_no from registry.student limit 1 42501
+r_stu select count(id),max(id) from registry.student (1, 1)
+r_lect select count(*) from registry.v_lect (1,)
+r_lect select identity_no from registry.student limit 1 42501
+r_advisor select count(*) from registry.v_advisor (71,)
+r_advisor select identity_no from registry.student limit 1 42501
+r_secretary select count(*) from registry.v_secretary (0,)
+r_secretary select identity_no from registry.student limit 1 42501
+r_dean select count(*) from registry.v_dean (62,)
+r_dean select identity_no from registry.student limit 1 42501
+r_dorm select count(*) from registry.v_dorm (0,)
+r_dorm select identity_no from registry.student limit 1 42501
+r_cash select count(*) from registry.v_cash (4000,)
+r_cash select identity_no from registry.student limit 1 42501
+r_admin select count(*) from registry.v_admin (4060,)
+r_admin select identity_no from registry.student limit 1 42501
+r_office select count(*) from registry.v_office (6,)
+r_office select identity_no from registry.student limit 1 42501

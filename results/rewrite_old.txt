@@ -1,0 +1,20 @@
+select s.id,(select count(*) from attendance a join enrollment e on e.term_id=a.term_id and a.enrollment_id=e.id where e.student_id=s.id and a.state='缺勤') from student s where s.id<=100 order by s.id
+Index Only Scan using student_pkey on student s  (cost=0.00..71784.69 rows=100 width=8) (actual time=1.963..181.005 rows=100 loops=1)
+  Index Cond: (id <= 100)
+  Heap Fetches: 100
+  SubPlan 1
+    ->  Aggregate  (cost=717.73..717.74 rows=1 width=8) (actual time=180.832..180.836 rows=100 loops=100)
+          ->  Nested Loop  (cost=4.71..717.71 rows=7 width=0) (actual time=14.417..180.471 rows=1770 loops=100)
+                ->  Bitmap Heap Scan on enrollment e  (cost=4.71..219.86 rows=60 width=16) (actual time=2.000..4.007 rows=6065 loops=100)
+                      Recheck Cond: (student_id = s.id)
+                      Heap Blocks: exact=620
+                      ->  Bitmap Index Scan on ix_query_1  (cost=0.00..4.70 rows=60 width=0) (actual time=1.641..1.641 rows=6133 loops=100)
+                            Index Cond: (student_id = s.id)
+                ->  Partition Iterator  (cost=0.00..8.28 rows=2 width=16) (actual time=143.295..166.304 rows=1770 loops=6065)
+                      Iterations: 8
+                      ->  Partitioned Index Scan using attendance_term_id_enrollment_id_timetable_id_occurs_key on attendance a  (cost=0.00..8.28 rows=2 width=16) (actual time=98.023..100.842 rows=1770 loops=48520)
+                            Index Cond: ((term_id = e.term_id) AND (enrollment_id = e.id))
+                            Filter: ((state)::text = '缺勤'::text)
+                            Rows Removed by Filter: 28230
+                            Selected Partitions:  1..8
+Total runtime: 181.152 ms

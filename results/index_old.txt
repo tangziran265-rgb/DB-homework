@@ -1,0 +1,6 @@
+select count(*) from attendance where state='缺勤' and occurs>=date '2026-02-20' and occurs<date '2026-03-20'
+Aggregate  (cost=11547.02..11547.03 rows=1 width=8) (actual time=9.262..9.262 rows=1 loops=1)
+  ->  Index Only Scan using ix_query_4 on attendance  (cost=0.00..11534.02 rows=5200 width=0) (actual time=0.031..8.731 rows=5650 loops=1)
+        Index Cond: ((occurs >= '2026-02-20'::date) AND (occurs < '2026-03-20'::date) AND (state = '缺勤'::text))
+        Heap Fetches: 5650
+Total runtime: 9.329 ms

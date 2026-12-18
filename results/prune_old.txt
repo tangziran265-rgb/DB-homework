@@ -1,0 +1,9 @@
+select count(*) from attendance where term_id::varchar='20262' and state='迟到'
+Aggregate  (cost=35816.09..35816.10 rows=1 width=8) (actual time=168.053..168.053 rows=1 loops=1)
+  ->  Partition Iterator  (cost=0.00..35815.00 rows=437 width=0) (actual time=149.533..167.244 rows=8689 loops=1)
+        Iterations: 8
+        ->  Partitioned Seq Scan on attendance  (cost=0.00..35815.00 rows=437 width=0) (actual time=149.489..166.422 rows=8689 loops=8)
+              Filter: (((state)::text = '迟到'::text) AND (((term_id)::character varying)::text = '20262'::text))
+              Rows Removed by Filter: 1191311
+              Selected Partitions:  1..8
+Total runtime: 168.148 ms

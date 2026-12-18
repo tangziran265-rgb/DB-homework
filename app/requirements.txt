@@ -1,0 +1,6 @@
+SQLAlchemy==1.4.54
+psycopg2-binary>=2.9,<3
+redis>=5,<8
+fastapi>=0.110,<0.129
+uvicorn>=0.30,<0.40
+networkx>=3.2,<3.3
